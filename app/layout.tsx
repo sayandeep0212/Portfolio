@@ -38,10 +38,11 @@ export const metadata: Metadata = {
     siteName: "Sayandeep Pradhan's Portfolio",
     images: [
       {
-        url: "/assets/hero-banner.webp",
+        url: "/assets/og-banner.png",
         width: 1200,
         height: 630,
-        alt: "Sayandeep Pradhan Portfolio",
+        type: "image/png",
+        alt: "Sayandeep Pradhan — Full Stack Developer",
       },
     ],
     locale: "en_US",
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Sayandeep Pradhan | Full Stack Dev & UI Designer",
     description: "Computer Science Engineering student, Full Stack Developer & UI Designer.",
-    images: ["/assets/hero-banner.webp"],
+    images: ["/assets/og-banner.png"],
     creator: "@sayandeep0212",
   },
   robots: {
