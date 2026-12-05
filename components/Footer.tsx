@@ -301,8 +301,22 @@ export default function Footer() {
 
         {/* 5. Bottom Copyright & Metadata Links */}
         <div className="pt-6 border-t border-gray-100 dark:border-gray-800/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] sm:text-xs text-gray-400 dark:text-gray-500 font-mono">
-          <div>
-            © {currentYear} Sayandeep Pradhan. All rights reserved.
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3">
+            <span>© {currentYear} Sayandeep Pradhan. All rights reserved.</span>
+            <a
+              href="https://viberank.dev/apps/Sayandeep%20Pradhan's%20Portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center opacity-90 hover:opacity-100 hover:-translate-y-0.5 transition-all"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://viberank.dev/badge?app=Sayandeep%20Pradhan's%20Portfolio&theme=dark"
+                alt="Sayandeep Pradhan's Portfolio on VibeRank"
+                className="h-6 sm:h-7 w-auto rounded"
+                loading="lazy"
+              />
+            </a>
           </div>
 
           <div className="flex items-center gap-3">
